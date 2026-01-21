@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enrollment - Galgotia University</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; }
+        .box {
+            width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        h3 { text-align: center; }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        button {
+            background: #002147;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .success {
+            color: green;
+            text-align: center;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h3>Course Enrollment</h3>
+
+    <form id="enrollForm">
+        <input type="text" id="name" placeholder="Candidate Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+
+        <select id="course">
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>BBA</option>
+            <option>MBA</option>
+        </select>
+
+        <select required>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>UPI</option>
+            <option>Net Banking</option>
+        </select>
+
+        <p><b>Course Fees:</b> ₹1,50,000</p>
+
+        <button type="submit">Pay & Enroll</button>
+    </form>
+
+    <div class="success" id="msg">
+        🎉 Payment Successful! <br>
+        Email confirmation has been sent.
+    </div>
+</div>
+
+<script>
+document.getElementById("enrollForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let course = document.getElementById("course").value;
+
+    alert(
+        "Email Sent!\n\n" +
+        "To: " + email + "\n\n" +
+        "Subject: Enrollment Confirmation\n\n" +
+        "Message:\nYou have successfully enrolled for " + course +
+        ". You will be notified shortly for next updates.\n\n" +
+        "— Galgotia University"
+    );
+
+    document.getElementById("msg").style.display = "block";
+    this.reset();
+});
+</script>
+
+</body>
+</html>
