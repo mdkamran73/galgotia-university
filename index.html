@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Galgotia University</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #f4f4f4; }
+        header {
+            background: #002147;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .btn {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            text-align: center;
+            background: #002147;
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Galgotia University</h1>
+    <p>World-Class Education & Infrastructure</p>
+</header>
+
+<div class="gallery">
+    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914">
+    <img src="https://images.unsplash.com/photo-1562774053-701939374585">
+    <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc">
+    <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238">
+</div>
+
+<a href="courses.html" class="btn">View Offered Courses</a>
+
+</body>
+</html>
